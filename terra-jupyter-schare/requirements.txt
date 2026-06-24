@@ -14,7 +14,7 @@ pdoc3
 bx-python
 fastinterval
 matplotlib-venn
-bleach==6.0.0
+bleach==6.4.0
 cycler
 h5py
 html5lib
